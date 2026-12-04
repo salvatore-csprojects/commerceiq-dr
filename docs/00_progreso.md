@@ -22,7 +22,7 @@ Actualización: 3 de diciembre de 2026.
 - [x] Pruebas, capturas y reproducción con versiones fijadas.
 - [x] Integración de la entrega local y documentación final.
 
-La publicación en GitHub/Tableau o web y el despliegue productivo no se realizaron. El modelo se entrega evaluado pero no recomendado para producción. Evidencia y límites en reports/validation.json y model_metrics.json.
+Repositorio de portafolio: https://github.com/salvatore-csprojects/commerceiq-dr . La publicación web del tablero, Tableau Public y el despliegue productivo no se realizaron. El modelo se entrega evaluado pero no recomendado para producción. Evidencia y límites en reports/validation.json y model_metrics.json.
 
 ## Aprendizaje posterior
 

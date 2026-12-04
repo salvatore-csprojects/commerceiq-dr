@@ -2,7 +2,7 @@
 
 **Analítica de e-commerce y ML con Olist, Brasil. Santo Domingo es un escenario empresarial simulado.**
 
-Proyecto local terminado: pipeline reproducible, SQL Server validado, notebook ejecutado, tablero interactivo, informe ejecutivo y evaluación temporal de un modelo experimental. No hay publicación externa ni despliegue productivo.
+Proyecto local terminado: pipeline reproducible, SQL Server validado, notebook ejecutado, tablero interactivo, informe ejecutivo y evaluación temporal de un modelo experimental. Repositorio de portafolio en GitHub; sin despliegue productivo.
 
 ## La decisión
 
@@ -83,4 +83,4 @@ Test: average precision **0.0718** frente a **0.0410** de referencia; precisión
 .venv/bin/python scripts/qa_dashboard.py
 ```
 
-El proyecto se entrega localmente. Publicación en GitHub/Tableau o despliegue web no fueron realizados. Conserva atribución y condiciones de Olist antes de compartir derivados.
+Repositorio: [salvatore-csprojects/commerceiq-dr](https://github.com/salvatore-csprojects/commerceiq-dr). El tablero HTML se abre localmente; no se ha activado GitHub Pages, Tableau Public ni un despliegue productivo. Se conserva atribución y condiciones de Olist.
