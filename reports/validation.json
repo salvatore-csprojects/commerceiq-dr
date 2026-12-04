@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "delivery_scope": "local portfolio, not external publication or production",
+  "completed_on": "2026-12-03",
+  "unit_and_reconciliation_tests": {
+    "passed": 11,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "notebook": {
+    "executed": true,
+    "error_outputs": 0,
+    "exported_html": true
+  },
+  "browser": {
+    "status": "passed",
+    "browser": "Chromium",
+    "tabs_tested": 6,
+    "categories": 74,
+    "monthly_rows": 18,
+    "filter_and_csv_download": true,
+    "desktop_and_mobile": true,
+    "javascript_errors": []
+  },
+  "sqlserver": {
+    "status": "passed",
+    "database": "CommerceIQ",
+    "schema": "cq",
+    "raw_counts": {
+      "orders": 99441,
+      "items": 112650,
+      "products": 32951,
+      "customers": 99441,
+      "payments": 103886,
+      "reviews": 99224,
+      "sellers": 3095,
+      "geolocation": 1000163,
+      "translations": 71
+    },
+    "historical_and_window_totals_match_python": true,
+    "order_logistics_and_review_totals_match_python": true,
+    "analytics_queries": 12,
+    "existing_dbo_tables_preserved": true
+  },
+  "model": {
+    "evaluated": true,
+    "recommended_for_production": false,
+    "reason": "low precision and test alert rate above hypothetical validation capacity"
+  },
+  "limitations": [
+    "Brazil historical data, Dominican context simulated",
+    "No costs or profitability estimate",
+    "Provisional observation window",
+    "Checkout feature availability assumed",
+    "No external publication performed"
+  ],
+  "verified_from_canonical_project": true
+}

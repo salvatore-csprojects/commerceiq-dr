@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "database": "CommerceIQ",
+  "schema": "cq",
+  "raw_counts": {
+    "orders": 99441,
+    "items": 112650,
+    "products": 32951,
+    "customers": 99441,
+    "payments": 103886,
+    "reviews": 99224,
+    "sellers": 3095,
+    "geolocation": 1000163,
+    "translations": 71
+  },
+  "historical_and_window_totals_match_python": true,
+  "order_logistics_and_review_totals_match_python": true,
+  "analytics_queries": 12,
+  "existing_dbo_tables_preserved": true
+}

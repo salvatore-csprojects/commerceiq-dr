@@ -1,0 +1,339 @@
+{
+  "prediction_time": "order approval; static customer and checkout attributes assumed available",
+  "features": [
+    "value_brl",
+    "freight_brl",
+    "units",
+    "seller_count",
+    "approval_hours",
+    "hour",
+    "weekday",
+    "month_number",
+    "customer_state",
+    "category"
+  ],
+  "excluded_promise_date_feature": true,
+  "excluded_events_before_prediction": 1235,
+  "split": "train approval Feb-Dec 2017, validation Jan-Mar 2018, test Apr-Jul 2018; label-maturation embargo at train/validation boundaries",
+  "train_n": 40120,
+  "validation_n": 16801,
+  "threshold_validation": 0.04477987421383648,
+  "split_audit": {
+    "train_latest_label": "2017-12-31 15:19:16",
+    "validation_first_approval": "2018-01-01 02:30:25",
+    "validation_latest_label": "2018-03-31 21:55:48",
+    "test_first_approval": "2018-04-01 00:11:16",
+    "overlapping_order_ids": 0
+  },
+  "threshold_policy": "maximize validation F1 subject to <=20% alerts; hypothetical capacity, not business-approved",
+  "validation": {
+    "n": 16801,
+    "prevalence": 0.06892446878162015,
+    "average_precision": 0.11309469251097054,
+    "roc_auc": 0.6264369491251087,
+    "precision": 0.12981298129812982,
+    "recall": 0.30569948186528495,
+    "f1": 0.18223938223938224,
+    "alert_rate": 0.16231176715671686,
+    "brier": 0.06479837817011286,
+    "confusion_matrix_tn_fp_fn_tp": [
+      13270,
+      2373,
+      804,
+      354
+    ]
+  },
+  "test": {
+    "n": 24606,
+    "prevalence": 0.04100625863610501,
+    "average_precision": 0.07181183800376803,
+    "roc_auc": 0.6334346981753782,
+    "precision": 0.0716496440730424,
+    "recall": 0.4588701684836472,
+    "f1": 0.1239459242403962,
+    "alert_rate": 0.2626188734455011,
+    "brier": 0.038959590212531196,
+    "confusion_matrix_tn_fp_fn_tp": [
+      17598,
+      5999,
+      546,
+      463
+    ]
+  },
+  "baseline_test": {
+    "n": 24606,
+    "prevalence": 0.04100625863610501,
+    "average_precision": 0.04100625863610501,
+    "roc_auc": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "alert_rate": 0.0,
+    "brier": 0.03933009897242013,
+    "confusion_matrix_tn_fp_fn_tp": [
+      23597,
+      0,
+      1009,
+      0
+    ]
+  },
+  "production_decision": "Do not deploy: low test precision and test alert rate exceeds hypothetical validation capacity.",
+  "limitations": [
+    "Only delivered orders with valid dates; not all incoming orders.",
+    "Checkout availability of category, item value and freight is assumed from historical extract; validate in a real source system.",
+    "No causal interpretation, production deployment or proven ROI.",
+    "Historical Brazil; not validated for Dominican Republic."
+  ],
+  "calibration": [
+    {
+      "predicted": 0.015168305469523885,
+      "observed": 0.027958387516254877
+    },
+    {
+      "predicted": 0.020986983380430087,
+      "observed": 0.021456436931079324
+    },
+    {
+      "predicted": 0.024360101053976676,
+      "observed": 0.025040650406504064
+    },
+    {
+      "predicted": 0.02793617822987209,
+      "observed": 0.030884265279583874
+    },
+    {
+      "predicted": 0.03297227682851442,
+      "observed": 0.036085825747724315
+    },
+    {
+      "predicted": 0.040643229221423854,
+      "observed": 0.04260162601626016
+    },
+    {
+      "predicted": 0.053150518423048784,
+      "observed": 0.055266579973992196
+    },
+    {
+      "predicted": 0.08695955216292296,
+      "observed": 0.0887516254876463
+    }
+  ],
+  "test_by_state": [
+    {
+      "state": "AC",
+      "n": 11,
+      "late_pct": 9.090909090909092,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.08615620406031128
+    },
+    {
+      "state": "AL",
+      "n": 88,
+      "late_pct": 13.636363636363635,
+      "precision": 0.13793103448275862,
+      "recall": 1.0,
+      "brier": 0.12464695314466634
+    },
+    {
+      "state": "AM",
+      "n": 39,
+      "late_pct": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.0009890457045291432
+    },
+    {
+      "state": "AP",
+      "n": 19,
+      "late_pct": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.003541155131106318
+    },
+    {
+      "state": "BA",
+      "n": 865,
+      "late_pct": 12.947976878612716,
+      "precision": 0.13196125907990314,
+      "recall": 0.9732142857142857,
+      "brier": 0.11590945750424173
+    },
+    {
+      "state": "CE",
+      "n": 309,
+      "late_pct": 10.355987055016183,
+      "precision": 0.10989010989010989,
+      "recall": 0.9375,
+      "brier": 0.095310893287826
+    },
+    {
+      "state": "DF",
+      "n": 565,
+      "late_pct": 4.2477876106194685,
+      "precision": 0.06779661016949153,
+      "recall": 0.16666666666666666,
+      "brier": 0.04071904438435816
+    },
+    {
+      "state": "ES",
+      "n": 494,
+      "late_pct": 11.336032388663968,
+      "precision": 0.11627906976744186,
+      "recall": 0.8928571428571429,
+      "brier": 0.10339245490276504
+    },
+    {
+      "state": "GO",
+      "n": 451,
+      "late_pct": 3.7694013303769403,
+      "precision": 0.03076923076923077,
+      "recall": 0.11764705882352941,
+      "brier": 0.036506794604452476
+    },
+    {
+      "state": "MA",
+      "n": 150,
+      "late_pct": 14.000000000000002,
+      "precision": 0.14189189189189189,
+      "recall": 1.0,
+      "brier": 0.12302639567404353
+    },
+    {
+      "state": "MG",
+      "n": 2746,
+      "late_pct": 3.4959941733430444,
+      "precision": 0.02564102564102564,
+      "recall": 0.010416666666666666,
+      "brier": 0.03396880692174927
+    },
+    {
+      "state": "MS",
+      "n": 180,
+      "late_pct": 5.555555555555555,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.05384914165745619
+    },
+    {
+      "state": "MT",
+      "n": 219,
+      "late_pct": 1.82648401826484,
+      "precision": 0.037037037037037035,
+      "recall": 0.5,
+      "brier": 0.018258270394908946
+    },
+    {
+      "state": "PA",
+      "n": 206,
+      "late_pct": 12.135922330097088,
+      "precision": 0.07042253521126761,
+      "recall": 0.2,
+      "brier": 0.11330606219123637
+    },
+    {
+      "state": "PB",
+      "n": 129,
+      "late_pct": 7.751937984496124,
+      "precision": 0.078125,
+      "recall": 1.0,
+      "brier": 0.07541878840993507
+    },
+    {
+      "state": "PE",
+      "n": 421,
+      "late_pct": 9.026128266033254,
+      "precision": 0.09181141439205956,
+      "recall": 0.9736842105263158,
+      "brier": 0.08269735017100271
+    },
+    {
+      "state": "PI",
+      "n": 120,
+      "late_pct": 17.5,
+      "precision": 0.17796610169491525,
+      "recall": 1.0,
+      "brier": 0.15140115652701233
+    },
+    {
+      "state": "PR",
+      "n": 1235,
+      "late_pct": 2.6720647773279356,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.026004062310871164
+    },
+    {
+      "state": "RJ",
+      "n": 2897,
+      "late_pct": 4.142216085605799,
+      "precision": 0.04077849860982391,
+      "recall": 0.7333333333333333,
+      "brier": 0.040353687105669375
+    },
+    {
+      "state": "RN",
+      "n": 113,
+      "late_pct": 9.734513274336283,
+      "precision": 0.10091743119266056,
+      "recall": 1.0,
+      "brier": 0.08881994991379967
+    },
+    {
+      "state": "RO",
+      "n": 54,
+      "late_pct": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.0008589582264320341
+    },
+    {
+      "state": "RR",
+      "n": 12,
+      "late_pct": 8.333333333333332,
+      "precision": 0.08333333333333333,
+      "recall": 1.0,
+      "brier": 0.07542111998551179
+    },
+    {
+      "state": "RS",
+      "n": 1234,
+      "late_pct": 2.512155591572123,
+      "precision": 0.0,
+      "recall": 0.0,
+      "brier": 0.02447409572872754
+    },
+    {
+      "state": "SC",
+      "n": 833,
+      "late_pct": 2.5210084033613445,
+      "precision": 0.03179650238473768,
+      "recall": 0.9523809523809523,
+      "brier": 0.025743840490747707
+    },
+    {
+      "state": "SE",
+      "n": 69,
+      "late_pct": 14.492753623188406,
+      "precision": 0.14492753623188406,
+      "recall": 1.0,
+      "brier": 0.12720062503974452
+    },
+    {
+      "state": "SP",
+      "n": 11076,
+      "late_pct": 2.6814734561213434,
+      "precision": 0.041176470588235294,
+      "recall": 0.09427609427609428,
+      "brier": 0.026070701394692915
+    },
+    {
+      "state": "TO",
+      "n": 71,
+      "late_pct": 8.450704225352112,
+      "precision": 0.1111111111111111,
+      "recall": 0.16666666666666666,
+      "brier": 0.08015348357751262
+    }
+  ]
+}

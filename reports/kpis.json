@@ -1,0 +1,17 @@
+{
+  "country": "Brasil",
+  "currency": "BRL",
+  "start": "2017-02-01",
+  "end_exclusive": "2018-08-01",
+  "orders": 89110,
+  "units": 101825,
+  "value_brl": 12230652.13,
+  "late_eligible": 89102,
+  "late_pct": 6.864043455814685,
+  "review_mean": 4.1449653660576065,
+  "review_coverage_pct": 99.3120861856133,
+  "repeat90_pct": 2.0504201680672267,
+  "repeat90_eligible_customers": 68425,
+  "historical_units": 110197,
+  "historical_value_brl": 13221498.11
+}

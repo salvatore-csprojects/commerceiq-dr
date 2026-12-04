@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "browser": "Chromium",
+  "tabs_tested": 6,
+  "categories": 74,
+  "monthly_rows": 18,
+  "filter_and_csv_download": true,
+  "desktop_and_mobile": true,
+  "javascript_errors": []
+}
