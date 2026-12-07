@@ -22,10 +22,14 @@ Actualización: 3 de diciembre de 2026.
 - [x] Pruebas, capturas y reproducción con versiones fijadas.
 - [x] Integración de la entrega local y documentación final.
 
-Repositorio de portafolio: https://github.com/salvatore-csprojects/commerceiq-dr . La publicación web del tablero, Tableau Public y el despliegue productivo no se realizaron. El modelo se entrega evaluado pero no recomendado para producción. Evidencia y límites en reports/validation.json y model_metrics.json.
+Repositorio de portafolio: https://github.com/salvatore-csprojects/commerceiq-dr . Demo interactiva en GitHub Pages: https://salvatore-csprojects.github.io/commerceiq-dr/ . No se utiliza Tableau Public ni se despliega el modelo como servicio productivo. El modelo se entrega evaluado pero no recomendado para producción. Evidencia y límites en reports/validation.json y model_metrics.json.
 
 ## Aprendizaje posterior
 
 El usuario prefirió recibir soluciones completas y comprenderlas. Se mantienen sus ejercicios originales y documentación histórica. Se puede estudiar el notebook por secciones y contrastarlo con SQL sin volver a organizar carpetas.
 
 Datos reales: Brasil/BRL. Santo Domingo: solo escenario simulado. No se calculó rentabilidad.
+
+## Demo web — 7 de diciembre de 2026
+
+Publicación estática desde main/docs en GitHub Pages. El pipeline genera docs/index.html y dashboards/commerceiq.html con el mismo contenido. No se publican CSV originales ni credenciales.
