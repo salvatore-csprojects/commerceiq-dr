@@ -14,6 +14,12 @@ Proyecto local terminado: pipeline reproducible, SQL Server validado, notebook e
 
 Demo interactiva accesible desde el navegador, sin instalaciones. Datos históricos de Olist/Brasil; no es un flujo de ventas en tiempo real.
 
+## Tableau Public
+
+**[Ver dashboard en Tableau Public →](https://public.tableau.com/app/profile/salvatore.lara/viz/CommerceIQDR-Categoriasyentregas-OlistBrasil/CommerceIQDRPrioridadcomercial)**
+
+Libro nativo de Tableau con resumen, top 15 categorías por valor, evolución mensual y retrasos de esas categorías. [Descargar el libro empaquetado](dashboards/tableau/CommerceIQ_DR_Tableau.twbx) · [Definiciones y actualización](docs/15_tableau.md). Usa datos históricos agregados; no recibe ventas en tiempo real.
+
 ## Abrir los resultados
 
 - **[Tablero interactivo](dashboards/commerceiq.html)**: abrir en navegador; funciona sin internet. Ventas, evolución, entregas, clientes, cohortes y ML. Filtros y descarga CSV.
@@ -77,7 +83,7 @@ Test: average precision **0.0718** frente a **0.0410** de referencia; precisión
 
 - [KPIs definitivos](docs/02_kpi_dictionary.md), [charter](docs/01_project_charter.md), [aceptación](docs/03_acceptance_criteria.md), [estado final](docs/00_progreso.md).
 - [Modelo de datos](docs/11_arquitectura.md), [model card](docs/12_model_card.md), [fuente y licencia](docs/13_fuente_licencia.md).
-- SQL Server reemplaza PostgreSQL para aprovechar el entorno existente. El tablero HTML con demo en GitHub Pages reemplaza Tableau Public; no requiere cuenta para visitarlo. Decisiones registradas, no equivalencias implícitas.
+- SQL Server reemplaza PostgreSQL para aprovechar el entorno existente. El tablero HTML en GitHub Pages y el dashboard nativo de Tableau Public ofrecen vistas complementarias del análisis; ambos pueden consultarse públicamente.
 - Geo y moneda siempre Brasil/BRL. No hay mapas brasileños etiquetados como RD, conversiones a DOP, causalidad demostrada ni beneficios inventados.
 - Datos originales, marts con identificadores, archivos temporales y modelo binario están excluidos de Git. Tablero y notebook contienen solo agregados. El modelo puede regenerarse; no cargar binarios joblib de terceros.
 

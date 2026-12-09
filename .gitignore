@@ -15,3 +15,6 @@ data/processed/*
 !data/processed/.gitkeep
 models/*.joblib
 *.log
+
+# Archivos temporales de Tableau
+*.twbr
